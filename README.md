@@ -2,6 +2,11 @@
 
 DeepSeek Harness 的语音播报模块：把 AI 流式输出的文字拆句朗读，并带一整套可替换的事件音效（含出场用的 MOSS 风格启动序列）。零依赖，不需要构建。
 
+## 在线体验
+
+- GitHub Pages：<https://like6666666666.github.io/dsh-voice-plugin/>
+- 豆包应用：<https://4mmr32q3pyjwr.doubao.link/app/app_17k6ftkabrz>
+
 ## 文件
 
 | 文件 | 用途 |
