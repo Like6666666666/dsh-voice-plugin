@@ -1,3 +1,4 @@
+import { startUpdateCheck } from './update.js'
 /**
  * dsh-voice-plugin — DSH bundle 入口
  *
@@ -54,6 +55,7 @@ function splitSentences(text, skipCode = true) {
 }
 
 export function apply(ctx, config = {}) {
+  startUpdateCheck()
   const api = {
     version: '1.1.0',
     splitSentences,
